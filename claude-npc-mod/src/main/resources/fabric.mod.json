@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "claudenpc",
+	"version": "${version}",
+	"name": "Claude NPC",
+	"description": "Claude lives in your world as an NPC. Start a chat message with 'claude' to talk to him, ask questions, or have him build with you.",
+	"authors": ["You + Claude"],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.claudenpc.ClaudeNpcMod"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
